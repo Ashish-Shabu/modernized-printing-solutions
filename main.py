@@ -43,7 +43,19 @@ RAZORPAY_KEY_SECRET = "9AiZepOIynKtEPTlAqEf0JbK"
 
 razorpay_client = razorpay.Client(auth=(RAZORPAY_KEY_ID, RAZORPAY_KEY_SECRET))
 
-cred = credentials.Certificate(r"C:\Users\Ashish\Desktop\Mini project\Confidential\modernized-printing-solution-firebase-adminsdk-fbsvc-31596e3d1a.json")
+cred = credentials.Certificate({
+    "type": "service_account",
+    "project_id": "modernized-printing-solution",
+    "private_key_id": "31596e3d1a33b945f0629371f5e5858895c5242d",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCThqVFBw6Xl/rf\nME9qeu4wgSgs4BztailbzqcLtqXeOQ6F/eJSWoPbnmb4bN29FPsjT18Gv1G8sNH7\nXriO/Jby59WW5UDovq6sibUIV7WU07AQWYu/39BVjejc/IO/ElmwduviJOqtOHnk\n8U1lyqYdJR8z5gM4IM+c/5nsd+91KimRV39wegU5Z0xbwLuGGD4GUj7wj+7ze7wT\naPNugaUL/E9vWhwtpEdUyT0WVmbWEqc/hc90W1sis0xWXb7jLH3VMTuZaEZAA1Ic\nEL3i9xrIJnbzJEiYQNuveawUFEDy9Owu6ZKEfxFs/4Ba/OKNv1XkhFWOEJlRsOyv\nNQvHw8Q7AgMBAAECggEAE8Pj66ok4dmaYoG5+iWrOPNs+woxxftFvEelKNQZR/sz\n/27C/k6jQO7pk9oeIUGo3hO5wxEp9dJo57lKl9mura+y9asUdbpqc7Jlf08lBGIS\nQjaFGzl006mWK9lnG1ftjU95jgxtJrUc27gaqwsqE1iQZCcqgkAfIMU8DasJ+ZPu\n9KOqk3+gIMfJFiXBiHQVbhnQtveBL7y0tgN5ow4VPgvlBLIkh/SlMuV1GjBPwL7N\n13kc+7TjBE0MYv7SueQ1HxcHssGR1uPmtulZJ3BkR/c+YymAHnInWNYrvQFJ3sF/\nRjKkXgZCcnn59SGerCPRs2FrkLdgqjLHi5m6VF6NOQKBgQDGl7+l46CCptoroO8f\nzm5YSSiLU1eghU/ZTor77662SpW0paZho3UGMbkG4q3wMlyvJa4x5EXOOaJBdYHZ\nR7vfyqVc+YRWntL+RWLglJyIUqo39L7tBmM/wJWIZ4roNh0gOuvGtuEIzUUHB4fG\ncRPCYxvzrF78PJwXWLRGmxVAEwKBgQC+K9qNJLNE1qHGGg9TQocpefPIq7fqZAdI\nVyZA5L7HCrkRsi72YOyk5+q0BKW1vrUInAXfOe7041mmGd3QkLKyrLR11NB8jdKP\ncBu0ulC5x3/Deqj2DUXjzUJ/vfEKt1nbyx4oJf+h8ic9kZIu/0gd5qHVuiGlqpto\neYaAVeWAOQKBgQCCqGhQzlhWXUyBE9r/xCNZNpjUQbsPQ2ZrhH9wjhsWmC+ysKGs\n74wYzTH807q4o4nTOilHbfZ3XffgtVz/BXEYJg1yBEALdWdAH4qUU3JBRpHzSrUq\n4N7/nMdE/UqoyKGVCO8CyGN6FQNrQosUBmWHqQlE4o2DyqSvv46sPXBXvQKBgQCK\nTjyJcAqM4wgOmj9RD05bpNzesbx1VEBTpUYl5fa1rZ/BNfSfrQgOOrjgKY0W69af\np1FB8tFN+tblTWSb3dCIz8AC/j6Oh1p+hUsxGlvBcU0DLv8Yy7hrn4lgfBSE9an9\nhvCsxE3xSrqtNWS6l2CslmJWnSMBaF3UEqX2SgI6SQKBgGfNXeM8X1FRCfH7yrBQ\nAORuaSy9nkgZ8qILpOyHUzwVp9NUWzAACAO0fdTO/7aTD3UsLxfFv0goNNfxf93M\nj90Lmy527/V6jcAitiaURf8JfhEt7yyz8+1cD315T2VAc+td3UoRf6yPkhocr9F0\nkYuWyaIbUirUaMAxRtXKkcD+\n-----END PRIVATE KEY-----\n",
+    "client_email": "firebase-adminsdk-fbsvc@modernized-printing-solution.iam.gserviceaccount.com",
+    "client_id": "112753328816155611980",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40modernized-printing-solution.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+})
 firebase_admin.initialize_app(cred)
 FIREBASE_API_KEY = "AIzaSyCUYR-bTjZFUbCBKUIJX_RFwnockOymYYk"
 
