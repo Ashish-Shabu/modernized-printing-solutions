@@ -137,6 +137,4 @@ The Flask backend includes routes for:
 - Print monitoring: `/fetch_print_events`
 - PDF utilities: `/get_pdf_page_count`
 
-## License
 
-No license is currently specified. Add a `LICENSE` file before distributing or reusing this project.
